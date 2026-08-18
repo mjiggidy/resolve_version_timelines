@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resolve-timeline-versioning"
+version = "0.1.0"
+description = "Timeline versioning tools for DaVinci Resolve"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [
+    { name = "Michael Jordan", email = "michael@glowingpixel.com" }
+]
+dependencies = [
+    "resolve-common @ git+https://github.com/mjiggidy/resolve_common.git"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
